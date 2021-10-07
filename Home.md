@@ -1,0 +1,3 @@
+# Welcome to the CS495-Adverse-Drug-Reaction-Game wiki!
+The overall plan for this project is to create a mobile game that will help promote health literacy in regards to the adverse drug reactions that may happen from drugs such as Tylenol, Motrin, Benadryl. 
+[Here is or sprint 0 presentation of the project](https://docs.google.com/presentation/d/1DvcLzJw-sQpV4G33xhKITOfkiufzWqEOjcL_9ZnLpCs/edit#slide=id.p)
